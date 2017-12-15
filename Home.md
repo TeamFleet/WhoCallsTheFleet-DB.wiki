@@ -1,1 +1,10 @@
-Welcome to the KanColle-JSON-Database wiki!
+* `speed` 航速
+  * `5` 低速
+  * `10` 高速
+  * `15` 高速+
+  * `20` 最速
+* `range` 射程
+  * `1` 短
+  * `2` 中
+  * `3` 长
+  * `4` 超长
