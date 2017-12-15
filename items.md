@@ -28,4 +28,4 @@
 * `bonus_on` [object] 装备到特定舰娘时，获得额外属性
   * 数组元素为object
     * `ships` [number] 对应舰娘ID -> `ships`
-    * `bonus_stat` 额外获得属性，内容与 `stat` 对应。**注：**此为**额外**属性
+    * `bonus_stat` 额外获得属性，内容与 `stat` 对应。**注：**此为_额外_属性
