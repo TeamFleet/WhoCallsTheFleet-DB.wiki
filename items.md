@@ -25,7 +25,9 @@
   * `torpedo` 雷装
 * `stat_bonus` [object] 装备到特定舰娘时，获得额外属性
   * 数组元素为object
-    * `ships` [number] 对应舰娘ID -> `ships`
+    * `ships` [number || string]
+      * 如果为数字，对应舰娘ID -> `ships`
+      * 如果以`class_`开头（如`class_1`），则为对应舰级ID -> `ship_classes`
     * `bonus` 额外获得属性，内容与 `stat` 对应。**注**：此为 _额外_ 属性
 * `dismantle` [number] 分解时获得资源
   * 按顺序资源为：油、弹、钢、铝
