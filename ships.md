@@ -43,8 +43,10 @@
 * `slot` [number] 装备格 & 每格搭载
   * length表示装备格数
   * 每个元素数字表示该格搭载量
-* `equip` [number] 默认装备ID -> `equipments`
-  * 对应装备格
+* `equip` [number || object] 默认装备
+  * 对应装备格，如果为 number，表示装备ID -> `equipments`，如果为 object：
+    * `id` -> `equipments`
+    * `star` 初始改修星级
 * `lines` 台词
   * `start` 入手台词
 * `scrap` [number] 废弃所得资源
