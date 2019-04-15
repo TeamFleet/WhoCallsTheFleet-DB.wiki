@@ -15,7 +15,7 @@
   		
 * `type` 舰种ID -> `ship_types.id` *means DD,CL,CA... but record in a number*
 
-* `class` 舰级ID -> `ship_classes.?` *XX Class*
+* `class` 舰级ID -> `ship_classes.id` *XX Class*
 
 * `class_no` 舰级编号（XX级N号舰）
 
@@ -107,7 +107,7 @@
   * `participate_night_battle_when_equip_swordfish` 当装备剑鱼时可参与夜战
 
 * <del>`lines` 台词</del>
-	* ...Not yet implemented
+  * ...Not yet implemented
 
-* `illust_extra` ??
-* `illust_version` ??
+* `illust_extra` seasonal CG 限定立绘
+  * -> `exillusts.id` -> [WhoCallsTheFleet-Pics](https://github.com/TeamFleet/WhoCallsTheFleet-Pics)
